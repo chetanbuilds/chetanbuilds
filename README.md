@@ -9,4 +9,9 @@ Outside of academics, I built a [grocery demand forecasting project](https://git
 
 Going forward, I want to work with larger, real business datasets, writing SQL, building Power BI and Tableau dashboards, and helping a team decide what to do next. Feel free to take a look at my pinned projects or connect with me through the links below.
 
+## Projects
+
+- **[Demand Forecast Performance](https://github.com/chetanbuilds/demand-forecast-performance):** Compared 4 forecasting methods on real grocery sales and cut forecast error by about 21%. `SQL` `Excel` `Power BI`
+- **[PassCraft](https://github.com/chetanbuilds/PassCraft):** A free web app that creates strong passwords in one click, live at [passcraft.space](https://passcraft.space). `JavaScript`
+
 [LinkedIn](https://www.linkedin.com/in/chetanbuilds/) · [Email](mailto:chetankumar05x@gmail.com)
